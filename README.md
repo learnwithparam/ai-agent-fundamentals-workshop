@@ -4,15 +4,17 @@ Welcome to the AI Agent Workshop! This hands-on learning experience will teach y
 
 ## 🌟 What You'll Learn
 
-Through 7 interactive Jupyter notebooks, you'll master:
+Through 9 interactive Jupyter notebooks, you'll master:
 
-1. **🧠 Agent Fundamentals** - Understand what makes an agent different from a chatbot
-2. **🔄 ReAct Pattern** - Implement the Reasoning + Acting loop
-3. **🛠️ Tool Integration** - Give your agents hands to interact with the world
-4. **⚡ Agent Loop** - Build robust execution cycles
-5. **💾 Memory Basics** - Enable agents to remember context and state
-6. **🛡️ Error Handling** - Make your agents resilient and reliable
-7. **🚀 Practical Agent** - Build a complete, real-world assistant
+1. **🧠 Agent Fundamentals** - Build your first stateful agent from scratch.
+2. **🔄 ReAct Pattern** - Implement the Reasoning + Acting loop manually.
+3. **🛠️ Tool Integration** - Use Native Function Calling with JSON schemas.
+4. **⚡ Agent Loop** - Automate multi-step reasoning with execution loops.
+5. **💾 Memory Basics** - Manage long conversations with sliding windows and summaries.
+6. **⛓️ AI Workflows** - Chain multiple specialized agents into a team.
+7. **🛡️ Error Handling** - Build self-correcting agents that handle hallucinations.
+8. **🤝 Human-in-the-loop** - Secure your agents with human approval points.
+9. **🚀 Practical Agent** - Build a complete "Research & Publishing Assistant".
 
 ## 🚀 Quick Start
 
@@ -42,13 +44,15 @@ Follow the notebooks in order - each builds on concepts from previous ones:
 
 | Notebook | Topic | Time | What You'll Build |
 |----------|-------|------|-------------------|
-| **01** | Agent Fundamentals | 45 min | Basic agent structure |
-| **02** | ReAct Pattern | 45 min | Agent that can reason and act |
-| **03** | Tool Integration | 60 min | Agent with calculator and search tools |
-| **04** | Agent Loop | 60 min | Autonomous execution loop |
-| **05** | Memory Basics | 60 min | Agent with conversation history |
-| **06** | Error Handling | 45 min | Robust agent that recovers from failures |
-| **07** | Practical Agent | 60 min | Complete personal assistant |
+| **01** | Agent Fundamentals | 30 min | Stateful "Sarah" assistant |
+| **02** | ReAct Pattern | 45 min | Thought-Action-Observation loop |
+| **03** | Tool Integration | 45 min | Smart home tools with schemas |
+| **04** | Agent Loop | 45 min | Recursive execution class |
+| **05** | Memory Basics | 45 min | Windowed & Summary memory |
+| **06** | AI Workflows | 45 min | Sequential research team |
+| **07** | Error Handling | 45 min | Self-correcting tool handler |
+| **08** | Human-in-the-loop | 45 min | Transfer-approval guardrails |
+| **09** | Practical Agent | 60 min | Full "Research & Publish" assistant |
 
 ## 🎯 Learning Approach
 
