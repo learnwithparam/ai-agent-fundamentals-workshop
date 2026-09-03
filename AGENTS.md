@@ -1,6 +1,6 @@
 # AI Agent Workshop - Interactive Notebooks
 
-Welcome to the AI Agent Workshop! This hands-on learning experience will teach you how to build autonomous AI agents using Python and modern LLMs.
+Interactive notebooks teaching how to build autonomous agents with Python and modern LLMs.
 
 **This is teaching material, not a product.** The bar is that a learner can clone it and run it.
 Optimise for a working first command and a clear error when something is missing, not for architecture.
