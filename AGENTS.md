@@ -1,32 +1,22 @@
-# AI Agent Workshop - Interactive Notebooks
+# AI Agent Fundamentals Workshop
 
-Interactive notebooks teaching how to build autonomous agents with Python and modern LLMs.
+Nine notebooks that build an AI agent in plain Python. This is teaching material. A learner must be able to clone it and run it.
 
-**This is teaching material, not a product.** The bar is that a learner can clone it and run it.
-Optimise for a working first command and a clear error when something is missing, not for architecture.
+## Commands
+- `make setup` makes `.env` from `env.example` and installs the packages with uv.
+- `make run` starts JupyterLab.
+- `make check` runs the offline gate. It must print `check: 0 problems`.
+- `make verify` runs every notebook on a real model. It needs a key and costs money.
 
-## Running it
-
-```bash
-make help
-make setup
-make install
-make dev
-make run
-```
-
-All targets: `help`, `setup`, `install`, `dev`, `run`, `build`, `up`, `down`, `logs`, `shell`, `restart`, `validate`, `test`, `clean` ....
-
-Python project (`pyproject.toml`). Use the repo's own virtualenv; never install into the system
-interpreter.
+## Layout
+- `01-*.ipynb` to `09-*.ipynb`: the lessons, in order.
+- `llm.py`: the only file that calls a model or names one. It is copied from the curriculum kit. Do not edit it here.
+- `scripts/check.py` and `scripts/verify.py`: the gate and the paid proof, also from the kit.
+- `docs/images/`: the picture in the README.
 
 ## Rules
-
-- **Never break the first-run path.** A learner hitting an error in step one abandons the workshop.
-  If you change setup, run it from a clean clone before calling it done.
-- **Explanations belong in the README and in notebook prose**, not in long code comments. The code is
-  the lesson; it should read as the clearest version of the idea.
-- **No em dashes** in prose, per the house rules in
-  `/Users/param/.claude/skills/lwp-shared/house-rules.md`.
-- **Pin what you can.** A workshop that worked last term and breaks this term because an upstream
-  package moved is the most common failure here.
+- Every model call goes through `llm.py`. Do not send `temperature`.
+- Clear all notebook outputs before you commit.
+- Plain English in prose: short sentences, no em dashes.
+- Pin package floors in `pyproject.toml` and keep `uv.lock` in git.
+- Never break the first run. If you change setup, run it from a clean clone.

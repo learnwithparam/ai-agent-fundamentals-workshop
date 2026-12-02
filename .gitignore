@@ -36,3 +36,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 .cache/
+# Saved runs from notebooks 08 and 09
+paused_run.json
+office_run.json
