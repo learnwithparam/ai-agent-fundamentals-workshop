@@ -1,0 +1,11 @@
+{
+  "name": "07-error-handling",
+  "ok": true,
+  "date": "2026-12-03",
+  "models": [
+    "anthropic/claude-haiku-5-5"
+  ],
+  "calls": 2,
+  "cost_usd": 7.8e-05,
+  "error": ""
+}

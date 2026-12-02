@@ -1,0 +1,11 @@
+{
+  "name": "06-ai-workflows",
+  "ok": true,
+  "date": "2026-12-03",
+  "models": [
+    "anthropic/claude-haiku-5-5"
+  ],
+  "calls": 2,
+  "cost_usd": 6.4e-05,
+  "error": ""
+}

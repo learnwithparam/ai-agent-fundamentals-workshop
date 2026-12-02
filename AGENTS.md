@@ -16,7 +16,7 @@ Nine notebooks that build an AI agent in plain Python. This is teaching material
 
 ## Rules
 - Every model call goes through `llm.py`. Do not send `temperature`.
-- Clear all notebook outputs before you commit.
+- Notebook outputs in git come only from `make verify`. Clear the outputs of any cell you run by hand.
 - Plain English in prose: short sentences, no em dashes.
 - Pin package floors in `pyproject.toml` and keep `uv.lock` in git.
 - Never break the first run. If you change setup, run it from a clean clone.

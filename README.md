@@ -76,6 +76,10 @@ flowchart LR
   Model -- no tools --> Answer[Answer in plain text]
 ```
 
+A real run from notebook 08. The agent pauses before it unlocks the door.
+
+![A real run from notebook 08. The agent pauses before it unlocks the door](docs/images/approval-run.png)
+
 ## Lessons
 Work through the notebooks in order. Each one builds on the last.
 
